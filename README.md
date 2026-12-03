@@ -9,7 +9,7 @@ This is a port, not a drop-in replacement. It was made for [Haico](https://githu
 ## Install
 
 ```bash
-cargo install --git https://github.com/JB-SelfCompany/megamemory-rs --locked
+cargo install megamemory --locked
 ```
 
 You need a Rust toolchain and a C/C++ compiler: Visual Studio Build Tools with the C++ workload on Windows, `build-essential` on Linux, Xcode Command Line Tools on macOS. A build takes a couple of minutes. The Windows binary also needs the Visual C++ Redistributable 2015-2022 (x64) and Windows 10 1903 or newer.
